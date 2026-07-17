@@ -1,0 +1,15 @@
+{
+  "version": "1.4.0",
+  "url": null,
+  "sha256": null,
+  "bundleID": "com.oxygn.aiusagebarpro",
+  "teamID": "XXXXXXXXXX",
+  "title": "AI Usage Bar Pro 1.4.0 release pending",
+  "description": "First release under the new name is being prepared. This manifest will be updated with the download URL and checksum once the release publishes.",
+  "buttons": [
+    {
+      "label": "Later",
+      "action": "dismiss"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+AI Usage Bar Pro
+
+Forked from Artzainnn/ClaudeUsageBar (https://github.com/Artzainnn/ClaudeUsageBar)
+at commit 0576281 (published as v1.3.1). The original ClaudeUsageBar codebase
+is (c) 2024-2026 Artzainnn, licensed MIT. This fork retains that copyright
+and adds Oxygn's expansion work (16+ provider support, multi-status endpoints,
+Swift 6 migration, cost-accuracy audit) as an MIT-licensed derivative work.
+
+Third-party runtime dependencies: none (this is a pure Swift app targeting
+macOS system frameworks only).

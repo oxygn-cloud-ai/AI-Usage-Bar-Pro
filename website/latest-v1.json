@@ -1,0 +1,12 @@
+{
+  "version": "1.2.1",
+  "title": "Important: v1.1 will stop running soon",
+  "description": "Your version of AIUsageBarPro is outdated. Download v1.2 to keep tracking your Claude usage and service status. Free, takes 10 seconds.",
+  "buttons": [
+    {
+      "label": "Update now",
+      "url": "https://github.com/oxygn-cloud-ai/AI-Usage-Bar-Pro/releases/latest/download/AIUsageBarPro-Installer.dmg",
+      "style": "primary"
+    }
+  ]
+}
